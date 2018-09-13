@@ -21,4 +21,9 @@ Set the block size to 100 k, when compressing. Has no effect when decompressing.
 bzip2 -h :- 
 -h is the shortform of -help. it prints this message.
 
+Image as proof is being added in google drive: 
+https://drive.google.com/file/d/13DvwMCrBTz7WZr8E3ebUQGq1_BTTk0be/view?usp=sharing
+
+Thank you.
+
 
