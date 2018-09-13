@@ -1,5 +1,3 @@
-Welcome to the Unix-and-Shell-Programming-16CS33 wiki!
-
 Details about the command : bzip 2 with its options like q,v,h,L,1
 
 What is bzip2 command?
